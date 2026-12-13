@@ -11,7 +11,9 @@
 **sukumar1612/sukumar1612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-- 🔭 I’m currently working on Full stack app dev (swift UIKit + FastAPI) 
+- 🩺 I’m currently working on preventive healthcare through wearables: pipelines for smartwatch and CGM data, and longevity models at the NUS Health Informatics Research Lab
+- 🔭 Before that: Full stack app dev (swift UIKit + FastAPI), building diabetes apps on wearable data at Goodbot
+- 🌐 The full story is at [sukumar1612.github.io](https://sukumar1612.github.io)
 - 👯 I’m looking to collaborate on new and interesting projects
 - 📫 How to reach me: Hit me up on [LinkedIn](https://www.linkedin.com/in/sukumar-ganesan-09867419a/)
 - ⚡ Fun fact: I love coffee
