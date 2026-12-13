@@ -11,7 +11,7 @@
 **sukumar1612/sukumar1612** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 -->
 
-- 🩺 I’m currently working on preventive healthcare through wearables: pipelines for smartwatch and CGM data, and longevity models at the NUS Health Informatics Research Lab
+- 🩺 I’m working on preventive, proactive healthcare: catching problems before they become diagnoses. Right now that means wearables, with data pipelines for smartwatch and CGM signals and longevity models at the NUS Health Informatics Research Lab, but the goal comes first and the tools will change
 - 🔭 Before that: Full stack app dev (swift UIKit + FastAPI), building diabetes apps on wearable data at Goodbot
 - 🌐 The full story is at [sukumar1612.github.io](https://sukumar1612.github.io)
 - 👯 I’m looking to collaborate on new and interesting projects
